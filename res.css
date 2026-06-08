@@ -1,0 +1,225 @@
+@media screen and (max-width:950px) {
+    .parent1{
+        width: 650px;
+    }
+    .col{
+        width: 300px;
+        gap:  20px 30px;
+    }
+    .img333{
+        width: 300px;
+        margin: 100px 350px;
+    }
+    .parent5{
+        width: 650px;
+    }
+    .p5{
+        width: 300px;
+    }
+    .h35{
+        font-size: xx-large;
+        width: 250px;
+        margin: 125px 30px ;
+    }
+    .p6{
+        width: 300px;
+        text-align: justify;
+    }
+    .btn1{
+        margin: 20px 10px;
+    }
+    .btn2{
+        margin: 20px 120px;
+    }
+    .parent4{
+            grid-template-rows: 4;
+                grid-template-columns: repeat(2, 4fr);
+                width: 500px;
+        }
+        .parent6{
+            direction: ltr;
+            width: 600px;
+        }
+        .img9{
+            width: 200px;
+            margin: 20px 40px;
+        }
+        .h666{
+            margin: 30px 435px;
+        }
+        .p666{
+            width: 310px;
+            margin: 80px 255px;
+            direction: rtl;
+        }
+        .btn3{
+            margin: 300px 455px;
+        }
+        .cardd{
+            grid-template-columns: repeat(2,2fr);
+            width: 450px;
+        }
+        .parent8{
+            flex-wrap: wrap;
+        }
+        .imghj{
+            width: 300px;
+            height: 300px;
+        }
+        .hj{
+            text-align: center;
+        }
+        .hjp{
+            text-align: center;
+        }
+}
+
+@media screen and (max-width:685px) {
+    .cardd{
+            grid-template-columns: repeat(2,2fr);
+            width: 300px;
+            justify-content: center;
+        }
+        .p321{
+            width: 380px;
+
+        }
+        .coll{
+            width: 150px;
+        }
+        .colp{
+            width: 150px;
+        }
+        .imgcol{
+            width: 150px;
+        }
+        .pcol1{
+            margin: 18px auto;
+        }
+        .pcol11{
+            margin: 18px auto;
+        }
+    .imghj{
+        width: 250px;
+        height: 250px;
+    }
+    .hjp{
+        width: 380px;
+        align-self: center;
+    }
+    .parent1{
+        width: 400PX;
+        .img1{
+            width: 70PX;
+            margin-top: 15PX;
+        }
+        .li122{
+            margin-right: -80px;
+        }
+        .li12{
+            margin: 20px 3px;
+            font-size: 15px;
+        }
+    }
+
+
+        .img333{
+        margin: 30px 40px;
+    }
+    header{
+        height: 600px;
+    }
+    .parent5{
+        width: 400px;
+        height: 500px;
+        
+    }
+    .p5{
+        margin: 220px 50px;
+        font-size: medium;
+        width: 280px;
+        color: rgba(0, 0, 0, 0.733);
+    }
+    .h35{
+        margin: 270px 50px;
+    }
+    .p6{
+        margin: 360px 50px;
+        width: 260px;
+    }
+    .btn1{
+        margin: 170px 20px;
+    }
+    .btn2{
+        margin: 170px 135px;
+    }
+
+
+    .parent3{
+        width: 326px;
+    }
+        .h22{
+            font-size: 40px;
+            margin-left: 120px;
+            
+            
+        }
+        .p11{
+            width: 300px;
+            text-align: justify;
+            margin: 100px 0;
+        }
+
+        .parent4{
+            grid-template-rows: 4;
+                grid-template-columns: repeat(2, 2fr);
+                width: 300px;
+                
+        }
+        .col1{
+            width: 150px;
+            height: 220px;
+            
+        }
+        .col1:hover{
+            scale: 1.02;
+        }
+        .p13{
+            width: 115px;
+            text-align: justify;
+        }
+        .p14{
+            width: 115px;
+            text-align: justify;
+        }
+
+
+        .parent6{
+            margin-top: 100px;
+            width: 350px;
+            height: 700px;
+        }
+        .img9{
+            width: 260px;
+            align-items: center;
+
+        }
+        .h666{
+            margin: 350px 188px;
+        }
+        .p666{
+            width: 280px;
+            margin: 400px 35px;
+
+        }
+        .btn3{
+            margin: 630px 205px;
+        }
+}
+
+
+
+
+
+
+
